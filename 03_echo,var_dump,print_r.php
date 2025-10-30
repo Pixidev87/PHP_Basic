@@ -17,7 +17,7 @@ $korok = [16, 32, '560'];
 
 //tömböket nem tudok echo-val kiíratni, var_dump vagy print_r
 
-//var_dump($nevek);
-//var_dump($korok);
+var_dump($nevek);
+var_dump($korok);
 
 print_r($szam1);
